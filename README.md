@@ -20,6 +20,10 @@ Works with Claude Code, Codex, Gemini CLI, Grok, Qwen Code, OpenCode and other A
 2. When Android asks, allow your browser to install apps.
 3. Open VibeSolo and scan the QR code shown by the VS Code extension (**Connect phone** in the VibeSolo panel).
 
+Easiest way: open the **VibeSolo panel** in VS Code. Its *Get the VibeSolo app* section shows a QR code: scan it with the phone camera to download the APK.
+
+![Get the app from the VibeSolo panel](media/panel.png)
+
 The APK does not update on its own: when a new version is out, download it again from this page. Your pairing is kept.
 
 ## Privacy
