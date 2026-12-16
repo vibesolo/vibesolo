@@ -13,12 +13,13 @@ Works with Claude Code, Codex, Gemini CLI, Grok, Qwen Code, OpenCode and other A
 | **VS Code extension** | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=vibesolo.makeai) · [Open VSX](https://open-vsx.org/extension/vibesolo/makeai) (Cursor, Windsurf, VSCodium) |
 | **Android app** | [Download VibeSolo.apk](https://github.com/vibesolo/vibesolo/releases/latest/download/VibeSolo.apk) |
 | **iPhone app** | Coming soon on the App Store |
+| **News** | [VibeSolo on Facebook](https://www.facebook.com/profile.php?id=61597339063198) |
 
 ### Installing the Android APK
 
 1. Open the download link on your phone.
 2. When Android asks, allow your browser to install apps.
-3. Open VibeSolo and scan the QR code shown by the VS Code extension (**Connect phone** in the VibeSolo panel).
+3. Open VibeSolo and scan the QR code shown by the VS Code extension (**Show pairing code** in the VibeSolo panel).
 
 Easiest way: open the **VibeSolo panel** in VS Code. Its *Get the VibeSolo app* section shows a QR code: scan it with the phone camera to download the APK.
 
@@ -28,10 +29,14 @@ The APK does not update on its own: when a new version is out, download it again
 
 ## Privacy
 
-Your code and AI sessions stay on your computer. The relay only forwards messages between your phone and your computer, encrypted in transit, and stores none of them. Each pairing has its own key, carried only in its QR code.
+Your code and AI sessions stay on your computer.
+
+- **End-to-end encrypted** (extension 0.14+ with app 0.2+): the phone and VS Code agree on keys directly. The relay only forwards ciphertext: it cannot read or change your messages, and stores none of them.
+- **On the same Wi-Fi, the phone connects straight to your computer**, without the relay.
+- **The pairing code works once and expires after 5 minutes.** Each phone has its own key and can be revoked from the VS Code panel.
 
 ## Feedback
 
-Open an [issue](https://github.com/vibesolo/vibesolo/issues) for bugs and ideas.
+Open an [issue](https://github.com/vibesolo/vibesolo/issues) for bugs and ideas, or message us on [Facebook](https://www.facebook.com/profile.php?id=61597339063198).
 
 This repository holds release downloads and the issue tracker; the source code is not public.
