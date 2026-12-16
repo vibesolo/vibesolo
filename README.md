@@ -15,6 +15,12 @@ Works with Claude Code, Codex, Gemini CLI, Grok, Qwen Code, OpenCode and other A
 | **iPhone app** | [TestFlight beta](https://testflight.apple.com/join/mc8eGKyP) (App Store coming soon) |
 | **News** | [VibeSolo on Facebook](https://www.facebook.com/profile.php?id=61597339063198) |
 
+### Can't find it in VS Code?
+
+Open Extensions (**Ctrl+Shift+X**, ⌘⇧X on Mac) and search **`@id:vibesolo.makeai`**, then click **Install**.
+
+![VS Code Extensions view: searching @id:vibesolo.makeai shows VibeSolo with an Install button](media/find-by-id.png)
+
 ### Installing the Android APK
 
 1. Open the download link on your phone.
