@@ -11,7 +11,7 @@ Works with Claude Code, Codex, Gemini CLI, Grok, Qwen Code, OpenCode and other A
 | | |
 |---|---|
 | **VS Code extension** | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=vibesolo.makeai) · [Open VSX](https://open-vsx.org/extension/vibesolo/makeai) (Cursor, Windsurf, VSCodium) |
-| **Android app** | [Download VibeSolo.apk](https://github.com/vibesolo/vibesolo/releases/latest/download/VibeSolo.apk) |
+| **Android app** | [Download VibeSolo.apk](https://github.com/vibesolo/vibesolo/releases/latest/download/VibeSolo.apk) · or Google Play test: [join the group](https://groups.google.com/g/vibesolo-testers), then [become a tester](https://play.google.com/apps/testing/vibesolo.makeai) |
 | **iPhone app** | [TestFlight beta](https://testflight.apple.com/join/mc8eGKyP) (App Store coming soon) |
 | **News** | [VibeSolo on Facebook](https://www.facebook.com/profile.php?id=61597339063198) |
 
