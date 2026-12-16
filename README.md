@@ -14,7 +14,7 @@ Works with Claude Code, Codex, Gemini CLI, Grok, Qwen Code, OpenCode and other A
 | **Android app** | [Download VibeSolo.apk](https://github.com/vibesolo/vibesolo/releases/latest/download/VibeSolo.apk) · or Google Play test: [join the group](https://groups.google.com/g/vibesolo-testers), then [become a tester](https://play.google.com/apps/testing/vibesolo.makeai) |
 | **iPhone app** | [TestFlight beta](https://testflight.apple.com/join/mc8eGKyP) (App Store coming soon) |
 | **Help** | [Step-by-step guide](https://remote.vibesolo.makeai.vn/help.html): VS Code, Android, iPhone, pairing, troubleshooting |
-| **News** | [VibeSolo on Facebook](https://www.facebook.com/profile.php?id=61597339063198) |
+| **News** | [VibeSolo on Facebook](https://www.facebook.com/vibesolo.makeai) |
 
 ### Can't find it in VS Code?
 
@@ -44,8 +44,8 @@ Your code and AI sessions stay on your computer.
 
 ## Feedback
 
-Open an [issue](https://github.com/vibesolo/vibesolo/issues) for bugs and ideas, or message us on [Facebook](https://www.facebook.com/profile.php?id=61597339063198).
+Open an [issue](https://github.com/vibesolo/vibesolo/issues) for bugs and ideas, or message us on [Facebook](https://www.facebook.com/vibesolo.makeai).
 
 This repository holds release downloads and the issue tracker; the source code is not public.
 
-<sub>Follow [VibeSolo on Facebook](https://www.facebook.com/profile.php?id=61597339063198) to get the latest product updates.</sub>
+<sub>Follow [VibeSolo on Facebook](https://www.facebook.com/vibesolo.makeai) to get the latest product updates.</sub>
