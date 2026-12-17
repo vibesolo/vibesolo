@@ -12,7 +12,7 @@ Works with Claude Code, Codex, Gemini CLI, Grok, Qwen Code, OpenCode and other A
 |---|---|
 | **VS Code extension** | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=vibesolo.makeai) · [Open VSX](https://open-vsx.org/extension/vibesolo/makeai) (Cursor, Windsurf, VSCodium) |
 | **Android app** | [Download VibeSolo.apk](https://github.com/vibesolo/vibesolo/releases/latest/download/VibeSolo.apk) · or Google Play test: [join the group](https://groups.google.com/g/vibesolo-testers), then [become a tester](https://play.google.com/apps/testing/vibesolo.makeai) |
-| **iPhone app** | [TestFlight beta](https://testflight.apple.com/join/mc8eGKyP) (App Store coming soon) |
+| **iPhone app** | [App Store](https://apps.apple.com/app/vibesolo/id6847717604), or [TestFlight](https://testflight.apple.com/join/mc8eGKyP) for early versions |
 | **Help** | [Step-by-step guide](https://remote.vibesolo.makeai.vn/help.html): VS Code, Android, iPhone, pairing, troubleshooting |
 | **News** | [VibeSolo on Facebook](https://www.facebook.com/vibesolo.makeai) |
 
@@ -30,7 +30,7 @@ Open Extensions (**Ctrl+Shift+X**, ⌘⇧X on Mac) and search **`@id:vibesolo.ma
 
 Easiest way: open the **VibeSolo panel** in VS Code. Its *Get the VibeSolo app* section shows a QR code: scan it with the phone camera to download the APK.
 
-![Get the app from the VibeSolo panel](media/panel.png)
+<img src="media/panel.png" alt="Get the app from the VibeSolo panel" width="380">
 
 The APK does not update on its own: when a new version is out, download it again from this page. Your pairing is kept.
 
